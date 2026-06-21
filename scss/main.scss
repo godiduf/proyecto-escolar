@@ -1,0 +1,42 @@
+@use 'sass:color';
+
+@import 'variables';
+
+.carousel img {
+  width: 100%;         
+  height: 200px;       
+  object-fit: contain;   
+  object-position: center; 
+  border-radius: 10px; 
+}
+
+.carousel-item img {
+  height: 200px;
+  object-fit: cover;
+}
+
+
+
+// Sección de Avisos
+.section-title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 2rem;
+  gap: 2rem;
+  text-align: center;
+}
+
+// Cards
+.card {
+  border: none;
+  transition: transform 0.3s ease;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .card-title {
+    color: $primary-color;
+    font-weight: 600;
+  }
+}

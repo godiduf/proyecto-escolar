@@ -1,0 +1,47 @@
+// Sidebar
+.sidebar {
+  width: 220px;
+  min-height: 100vh;
+  background-color: #212529;
+
+  &__title {
+    font-size: 1.5rem;
+    margin-bottom: 1rem;
+    font-weight: bold;
+  }
+
+  .nav-link {
+    padding: 0.5rem 1rem;
+    border-radius: 4px;
+
+    &:hover {
+      background-color: rgba(255, 255, 255, 0.1);
+    }
+  }
+}
+
+// Dashboard
+.dashboard__title {
+  font-size: 2rem;
+  font-weight: 600;
+  margin-bottom: 1.5rem;
+}
+
+// Table
+.table {
+  border-radius: 8px;
+  overflow: hidden;
+
+  th {
+    text-align: center;
+  }
+
+  td {
+    vertical-align: middle;
+    text-align: center;
+  }
+
+  button {
+    margin: 0 0.2rem;
+  }
+}
